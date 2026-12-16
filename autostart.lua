@@ -1,0 +1,15 @@
+-- See https://wiki.hypr.land/Configuring/Basics/Autostart/
+local a = require("alias")
+hl.on("hyprland.start", function () 
+  hl.exec_cmd(a.terminal)
+  hl.exec_cmd("steam")
+  hl.exec_cmd("hyprpm reload -n")
+  hl.exec_cmd("nm-applet")
+  hl.exec_cmd(a.browser)
+  hl.exec_cmd("dunst")
+  hl.exec_cmd("discord")
+  hl.exec_cmd("~/.config/hypr/scripts/workspace_monitor.sh")
+  hl.exec_cmd("~/.config/hypr/scripts/workspace_color.sh")
+  hl.exec_cmd("noisetorch")
+end)
+
